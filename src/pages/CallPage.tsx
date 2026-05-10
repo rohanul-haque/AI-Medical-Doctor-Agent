@@ -33,10 +33,11 @@ const CallPage = () => {
 
   // ⏱️ Timer state
   const [seconds, setSeconds] = useState(0);
-  const timerRef = useRef<NodeJS.Timeout | null>(null);
+  const timerRef = useRef<null | any>(null);
 
   const vapiRef = useRef<any>(null);
   const { id } = useParams() as { id: string };
+  // @ts-ignore
   const Vapi = VapiModule.default;
 
   // fetch session
